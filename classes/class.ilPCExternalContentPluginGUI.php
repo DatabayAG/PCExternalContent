@@ -46,7 +46,7 @@ class ilPCExternalContentPluginGUI extends ilPageComponentPluginGUI
     {
         // perform valid commands
         $cmd = $this->ctrl->getCmd();
-        if (in_array($cmd, ["create", "save", "edit", "update", "cancel", "viewPage"])) {
+        if (in_array($cmd, ["insert", "create_plug", "create","save", "edit", "update", "cancel", "viewPage"])) {
             $this->$cmd();
         }
     }
@@ -58,6 +58,14 @@ class ilPCExternalContentPluginGUI extends ilPageComponentPluginGUI
     {
         $form = $this->initForm(true);
         $this->tpl->setContent($form->getHTML());
+    }
+
+    /**
+     * Save the new page content (new cmd in ILIAS 10)
+     */
+    public function create_plug(): void
+    {
+        $this->create();
     }
 
     /**
