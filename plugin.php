@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Copyright (c) 2021 Institut fuer Lern-Innovation, Friedrich-Alexander-Universitaet Erlangen-Nuernberg
  * GPLv3, see docs/LICENSE
@@ -24,4 +25,3 @@ $responsible_mail = "fneumann@databay.de";
 
 // this plugin has an own exporter class
 $supports_export = true;
-?>
