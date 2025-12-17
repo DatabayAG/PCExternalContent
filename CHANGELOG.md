@@ -1,5 +1,8 @@
 # Change Log
 
+## Version 4.0 for ILIAS 10 (2025-12-17)
+* Update for ILIAS 10
+
 ## Version 3.0 for ILIAS 9 (2024-09-19)
 * Update for ILIAS 9
 

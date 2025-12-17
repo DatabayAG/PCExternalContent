@@ -6,7 +6,11 @@ GPLv3, see LICENSE
 
 This plugin allows the use of external contents (e.g. via LTI 1.1) on ILIAS content pages.
 
-NOTE: You must install the [ExternalContent](https://github.com/DatabayAG/ExternalContent) plugin before you can use this plugin.
+NOTE 1: You must install the [ExternalContent](https://github.com/DatabayAG/ExternalContent) plugin before you can use this plugin.
+
+NOTE 2: The export of pages with this content needs as Fix in ILIAS 10, 
+see https://mantis.ilias.de/view.php?id=46622
+      
 
 ## Installation
 
